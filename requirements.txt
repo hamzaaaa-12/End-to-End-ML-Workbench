@@ -10,3 +10,5 @@ joblib==1.5.2
 spacy==3.8.20
 datasets==3.3.2
 langdetect==1.0.9
+huggingface_hub == 0.24.6
+
