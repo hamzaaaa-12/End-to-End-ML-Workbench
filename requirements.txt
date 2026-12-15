@@ -12,3 +12,4 @@ datasets==3.3.2
 langdetect==1.0.9
 huggingface_hub == 0.24.6
 nltk==3.9.0
+

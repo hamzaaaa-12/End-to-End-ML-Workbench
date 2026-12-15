@@ -213,7 +213,7 @@ selected_page = st.sidebar.radio(
 )
 
 # Import each page from its own file.
-from views import numerical_page, image_page, text_page
+from gui.views import numerical_page, image_page, text_page
 
 # Connect the sidebar selection to the matching page renderer.
 page_renderers = {
